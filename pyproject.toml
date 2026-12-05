@@ -1,0 +1,17 @@
+[project]
+name = "hack-delta-force-2026"
+version = "0.3.0"
+description = "Sample preset printer for Delta Force"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+hack-delta-force-2026 = "hack_delta_force_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# page-hq2j-06e961
