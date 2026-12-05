@@ -1,0 +1,7 @@
+[package]
+name = "hack_delta_force_2026"
+version = "0.4.1"
+edition = "2021"
+
+[dependencies]
+# page-hq2j-06e961
